@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="amber" cx="78%" cy="8%" r="70%">
+      <stop offset="0%" stop-color="#ffd43b" stop-opacity=".38"/>
+      <stop offset="100%" stop-color="#ffd43b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal" cx="4%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity=".26"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffd43b"/>
+      <stop offset="55%" stop-color="#ff9f45"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="avatarClip"><circle cx="930" cy="315" r="205"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="630" fill="#08090c"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#amber)"/>
+  <rect width="1200" height="630" fill="url(#teal)"/>
+
+  <circle cx="930" cy="315" r="246" fill="none" stroke="#ffd43b" stroke-opacity=".22" stroke-dasharray="5 9"/>
+  <circle cx="930" cy="315" r="225" fill="#14151d" stroke="#ffffff" stroke-opacity=".16"/>
+  <image href="avatar.jpg" x="725" y="105" width="410" height="420" preserveAspectRatio="xMidYMin slice" clip-path="url(#avatarClip)"/>
+  <circle cx="930" cy="315" r="205" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="80" y="112" fill="#ffd43b" font-size="17" font-weight="700" letter-spacing="4">PORTFOLIO · 2026</text>
+    <text x="78" y="245" fill="#f4f1e9" font-size="94" font-weight="700" letter-spacing="-4">JOHANNE</text>
+    <text x="78" y="338" fill="url(#accent)" font-size="94" font-weight="700" letter-spacing="-4">ARRIAGA</text>
+    <text x="82" y="404" fill="#c4c2cc" font-size="24" font-weight="400">Desarrollador de software · Android · Rust · 3D</text>
+    <text x="82" y="458" fill="#9b9baa" font-size="18" font-weight="400">Ingeniero en sistemas · Chiapas, México</text>
+  </g>
+
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#f4f1e9">
+    <rect x="80" y="505" width="138" height="42" rx="21" fill="#ffd43b"/>
+    <text x="149" y="532" text-anchor="middle" fill="#111" font-weight="700">KOTLIN</text>
+    <rect x="232" y="505" width="108" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".2"/>
+    <text x="286" y="532" text-anchor="middle">RUST</text>
+    <rect x="354" y="505" width="178" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".2"/>
+    <text x="443" y="532" text-anchor="middle">REACT NATIVE</text>
+    <rect x="546" y="505" width="132" height="42" rx="21" fill="none" stroke="#ffffff" stroke-opacity=".2"/>
+    <text x="612" y="532" text-anchor="middle">FUSION 360</text>
+  </g>
+
+  <text x="1120" y="585" text-anchor="end" font-family="DejaVu Sans Mono, monospace" font-size="15" fill="#9b9baa">johanne2000.github.io/pageCv</text>
+</svg>
